@@ -27,7 +27,7 @@ Feature only available for logged in users.
 Logged in users are able to access their payment history in their personal dashboards.
 Logged in users are able to settle payments either on the personal dashboard or on the individual group page (in each expense tile).
 
-4. Commends - seeing comments, posting comments, editing comments, deleting comments
+4. Comments - seeing comments, posting comments, editing comments, deleting comments
 Feature only available for logged in users.
 Logged in users are able to view expense details and add any relevant comments below the expense details.
 Logged in users are able to edit or delete the comment they made.
