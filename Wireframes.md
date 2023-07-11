@@ -6,4 +6,5 @@
 ![IMG_0271](https://github.com/vjolaj/Capstone-project/assets/98300641/833a45d4-c62a-458e-a9af-d502f87e3282)
 ![IMG_0272](https://github.com/vjolaj/Capstone-project/assets/98300641/163f51af-b8e6-4157-8cba-00f9f2fe4b33)
 ![IMG_0273](https://github.com/vjolaj/Capstone-project/assets/98300641/1e853830-f20a-41cc-962d-41e27a2a11be)
+![IMG_0273 2](https://github.com/vjolaj/Capstone-project/assets/98300641/d98aaab4-b13b-43ee-9247-44560ffcf31b)
 
