@@ -1,2 +1,3 @@
 
-![Capstone_Splitwise_](https://github.com/vjolaj/Capstone-project/assets/98300641/4cacaf38-abe4-47b6-93d2-11caa4d932e3)
+
+![Capstone_Splitwise](https://github.com/vjolaj/Capstone-project/assets/98300641/55427e0d-1404-4407-9510-e6d23fe1e7bf)
