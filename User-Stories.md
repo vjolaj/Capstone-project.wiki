@@ -50,12 +50,12 @@
 * When clicking on "View Expense", a right panel will appear with the expense details and any associated comments.
 *As the creator of the expense, I have the option to edit the expense details or delete the expense entirely.
 
-##Payments CRUD (GET, POST)
+###Payments CRUD (GET, POST)
 * As a logged in user who is part of the group, I would like to be able to navigate to my personal dashboard to view a list of payments that are due (not settled) and past payments.
 * I can settle the payment either on this page, or on the individual group page when clicking on the expense "Record Payment modal"
 * This modal will prompt me to confirm the details of my payment and select the payment method (cash, venmo, direct deposit)
 
-##Comments CRUD (GET, POST, PUT, DELETE)
+###Comments CRUD (GET, POST, PUT, DELETE)
 * As a logged in user who is part of the group, I would like to be able to navigate to my group dashboard and view details of any expense.
 * When clicking on "View Expense", I would like to see the expense details populate on a right panel on the page, along with the option to add a comment.
 * Clicking "Add a Comment" will make a text input form appear, in which I can input my comment.
@@ -63,7 +63,7 @@
 * I am able to make multiple comments per expense.
 
 
-OPTIONAL
+###OPTIONAL
 # Budget Summary CRUD (GET, POST, EDIT, DELETE)
 * As a logged in user, I would like to be able to navigate to the Budget Summary button on the main page to view a page of my budgets for different categories.
 * This page will, at a minimum, display a pie chart of percentage of my payments and how much I have allocated to different expense categories (food, housing, utilities etc).
